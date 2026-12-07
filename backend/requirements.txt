@@ -1,10 +1,10 @@
 # Core
-Django==5.0.6
+Django==5.2.17
 djangorestframework==3.15.2
 psycopg2-binary==2.9.13
 
 # Auth
-djangorestframework-simplejwt==5.3.1
+djangorestframework-simplejwt==5.5.1
 
 # Filtering & Search
 django-filter==24.2
@@ -14,14 +14,14 @@ django-cors-headers==4.4.0
 drf-spectacular==0.27.2
 
 # Environment
-python-dotenv==1.0.1
+python-dotenv==1.2.2
 
 # Testing
-pytest==8.3.2
+pytest==9.0.3
 pytest-django==4.8.0
 factory-boy==3.3.1
 coverage==7.6.1
 
 # Dev tools
-black==24.8.0
+black==26.10.1
 isort==5.13.2
